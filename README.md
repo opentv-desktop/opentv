@@ -74,7 +74,7 @@
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [OpenTV-win-x64-setup.exe](../../releases) | Run installer → launch OpenTV |
+| **Windows x64** | [OpenTV-win-x64.7z](../../releases) | Run installer → launch OpenTV |
 | **Linux x64** | [OpenTV-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 | **macOS Apple Silicon** | [OpenTV-mac-arm64.dmg](../../releases) | Open DMG → drag to Applications |
 | **macOS Intel** | [OpenTV-mac-x64.dmg](../../releases) | Open DMG → drag to Applications |
